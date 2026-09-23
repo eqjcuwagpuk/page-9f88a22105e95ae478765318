@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e6f79da12fe1d3a90564d38f",
+  "owner": "eqjcuwagpuk",
+  "repo": "page-9f88a22105e95ae478765318",
+  "title": "Everlife",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9f88a22105e95ae478765318",
+      "a": "Everlife",
+      "b": "2027最新官网",
+      "entity": "Everlife",
+      "brand": "Everlife",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e8b02900bff1907c9f8690bc95e31d01f69e5541f0979f271b6e169fee5ac5c4",
+      "content": {
+        "primary_entity": "Everlife",
+        "keyword1": "Everlife",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选客户端，导入订阅即可开始使用。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑好套餐，导入订阅后即可体验。",
+          "AI_CLOSING_TITLE": "选好套餐，轻松连接",
+          "AI_DESCRIPTION": "，主打海外网络加速，提供基础版、旗舰版与团队版三档订阅方案。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并含 IPLC 专线游戏加速与全节点流媒体解锁；团队版每月 1000GB 流量、支持 20 台设备，可定制企业路由。用户可按设备数量、流量与预算选择合适套餐，搭配常见客户端导入订阅使用。",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度与订阅周期三个角度整理选择依据。",
+          "AI_FEATURES_TITLE": "快速了解套餐要点",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，可按常用终端数量对号入座。",
+          "AI_FEATURE_TEXT_2": "100GB、300GB、1000GB 三档月流量，满足轻度浏览到多设备高清流媒体的不同消耗。",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付更省，旗舰版与团队版附带专线优化和优先支持权益。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TITLE_2": "流量额度分级",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "选择套餐、确认设备适配、按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "Everlife 提供海外网络加速订阅，覆盖基础版、旗舰版与团队版，适合个人多设备与企业团队按需选择。套餐包含流量额度、在线设备数与流媒体、游戏加速等权益。",
+          "AI_HERO_SUBTITLE": "Everlife 海外加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "月付年付灵活订阅",
+          "AI_HIGHLIGHT_3": "全节点流媒体与游戏优化",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，100GB 流量、3 台设备；旗舰版 ¥35/月或 ¥350/年，300GB 流量、5 台设备，含 IPLC 专线与优先支持；团队版 ¥85/月或 ¥850/年，1000GB 流量、20 台设备，可定制路由。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "访问购买链接，按设备数量与月流量需求在基础版、旗舰版、团队版中选一档。",
+          "AI_STEP_TEXT_2": "确认在线设备数与系统是否匹配，企业用户可关注团队版定制路由与专属客户经理。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅链接，按客户端文档完成配置后连接使用。",
+          "AI_STEP_TITLE_1": "选择合适套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅连接",
+          "AI_VISUAL_TITLE": "Everlife 加速订阅",
+          "AI_FAQ_ANSWER_1": "订阅链接通常以导入方式添加到客户端，客户端不同导入路径略有差异，可参考客户端说明文档完成配置。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台设备，团队版支持 20 台设备，可按日常使用数量选择。",
+          "AI_FAQ_ANSWER_3": "基础版配备普通线路节点池，旗舰版含 IPLC 专线并针对游戏加速优化，团队版提供 VIP 专属高带宽节点。",
+          "AI_FAQ_ANSWER_4": "适合的套餐取决于流量与设备数，轻度使用可先选基础版，需要流媒体与专线优化可考虑旗舰版。",
+          "AI_FAQ_ANSWER_5": "月付和年付均可选择，年付价格更划算，例如旗舰版月付 ¥35、年付 ¥350。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_2": "同一账号可以在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "不同套餐的线路有什么区别？",
+          "AI_FAQ_QUESTION_4": "怎么判断哪个套餐适合自己？",
+          "AI_FAQ_QUESTION_5": "套餐支持月付和年付吗？",
+          "AI_FAQ_TITLE": "使用与套餐常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ciyuanyunjc.com",
+    "host": "ciyuanyunjc.com"
+  },
+  "file_hashes": {
+    "index.html": "61780111247f16ef8c57372df2dba2e9e74478180dd01e7f5b4c7e9ad5e005ee",
+    "sitemap.xml": "7147b68c4bd0e39e44417a4b83517eda89a8c9abde665c3b8c6b7775a0e499a3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f5a10357654fe97e7db759100fd6b03349d6011e3875ebf8b646c72d146fdaea",
+    "robots.txt": "3374849f062a0742dd91c72aff83cb91c1201d37cca3f1b3db19d4b6ab25c3c7",
+    "14ce1d59e263dfc7ffb12f70d9456154.txt": "aebd0875a6f5f7081187840338430201ac7a9e676b688e93ab9fe8b387b33095"
+  },
+  "revision": "3a28942852fa2c198ac5b92707d4bf8113a7b8bf6c7ac1f0de1be160b2608a4a"
+}
